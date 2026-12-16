@@ -95,18 +95,48 @@ func main() {
 
 ---
 
-## 🏆 Trofi GitHub
+## 🧭 Roadmap Belajar & Karier
+
+```mermaid
+flowchart LR
+    A([🌱 Fullstack Web]) --> B([⚙️ Backend Node.js & NestJS])
+    B --> C([🐹 Golang])
+    C --> D([🧩 Microservices])
+    D --> E([☁️ Cloud & DevOps])
+    E --> F([🚀 System Design])
+
+    style A fill:#1f6feb,stroke:#58a6ff,color:#fff
+    style B fill:#e0234e,stroke:#ff7b9c,color:#fff
+    style C fill:#00add8,stroke:#79e0ff,color:#fff
+    style D fill:#8957e5,stroke:#d2a8ff,color:#fff
+    style E fill:#0072c6,stroke:#58a6ff,color:#fff
+    style F fill:#238636,stroke:#56d364,color:#fff
+```
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=renarmndo&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies"/>
+
+| 🎯 Fokus | 📌 Status |
+|:--|:--:|
+| Golang untuk backend berperforma tinggi | ![Aktif](https://img.shields.io/badge/-Sedang%20Aktif-00E676?style=flat-square) |
+| NestJS & arsitektur modular | ![Aktif](https://img.shields.io/badge/-Sedang%20Aktif-00E676?style=flat-square) |
+| React & Next.js | ![Belajar](https://img.shields.io/badge/-Terus%20Belajar-FFC107?style=flat-square) |
+| Docker, Nginx & CI/CD | ![Belajar](https://img.shields.io/badge/-Terus%20Belajar-FFC107?style=flat-square) |
+| Microservices & System Design | ![Eksplorasi](https://img.shields.io/badge/-Eksplorasi-29B6F6?style=flat-square) |
+
 </div>
 
 ---
 
-## 📈 Grafik Aktivitas
+## 📂 Proyek Unggulan
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=renarmndo&theme=tokyo-night&hide_border=true&area=true&custom_title=Grafik%20Kontribusi%20Saya" alt="activity graph" width="95%"/>
+
+| Proyek | Deskripsi | Tech |
+|:--|:--|:--|
+| [**nama-proyek-1**](https://github.com/renarmndo/nama-proyek-1) | Tulis deskripsi singkat proyek kamu di sini | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) |
+| [**nama-proyek-2**](https://github.com/renarmndo/nama-proyek-2) | Tulis deskripsi singkat proyek kamu di sini | ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
+| [**nama-proyek-3**](https://github.com/renarmndo/nama-proyek-3) | Tulis deskripsi singkat proyek kamu di sini | ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
+
 </div>
 
 ---
