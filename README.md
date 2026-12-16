@@ -1,80 +1,152 @@
-# 💫 About Me:
-I’m currently studying and focusing on Fullstack Web Development (Backend & Frontend).  
-Mainly passionate in building scalable backend systems with Node.js, Express, NestJS, and Prisma.  
-Also exploring frontend development with React, Next.js, and TailwindCSS 🚀  
+<!-- HEADER ANIMASI (gelombang bergerak) -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=230&section=header&text=Rendani%20Hutagaol&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%7C%20Golang%20%E2%80%A2%20NestJS%20%E2%80%A2%20Fullstack%20Web&descAlignY=58&descSize=20" width="100%" alt="header"/>
+
+<!-- TEKS MENGETIK -->
+<a href="https://github.com/renarmndo">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Halo%2C+saya+Rendani+%F0%9F%91%8B;Software+Developer+%26+Web+Developer;Membangun+backend+scalable+dengan+Golang+%26+NestJS;Frontend+modern+dengan+React+%26+Next.js;Selalu+belajar%2C+selalu+berkembang+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Status-Open%20to%20Work-00E676?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="status"/>
+<img src="https://img.shields.io/badge/Location-Indonesia%20%F0%9F%87%AE%F0%9F%87%A9-red?style=for-the-badge" alt="location"/>
+<img src="https://komarev.com/ghpvc/?username=renarmndo&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="views"/>
+
+</div>
 
 ---
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Rendani Hutagaol) 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_renarmando) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rendanihutagaol) 
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@renarmndo) 
+## 👨‍💻 Tentang Saya
+
+<img align="right" width="320" src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/coding-gif-2.gif" alt="coding"/>
+
+```go
+package main
+
+import "fmt"
+
+type Developer struct {
+	Name       string
+	Role       []string
+	Backend    []string
+	Frontend   []string
+	Learning   []string
+	OpenToWork bool
+}
+
+func main() {
+	me := Developer{
+		Name:       "Rendani Hutagaol",
+		Role:       []string{"Software Developer", "Web Developer"},
+		Backend:    []string{"Golang", "Node.js", "NestJS", "Express", "Prisma"},
+		Frontend:   []string{"React", "Next.js", "TailwindCSS"},
+		Learning:   []string{"System Design", "Microservices", "Cloud & DevOps"},
+		OpenToWork: true,
+	}
+
+	fmt.Printf("Hello, I'm %s 🚀\n", me.Name)
+}
+```
+
+- 🔭 Fokus membangun **sistem backend yang scalable & maintainable**
+- ⚡ Menggunakan **Golang** untuk performa tinggi dan **NestJS** untuk arsitektur yang rapi
+- 🎨 Menyukai frontend modern dengan **React, Next.js & TailwindCSS**
+- 🌱 Sedang mendalami **System Design, Microservices, dan DevOps**
+- 🤝 Terbuka untuk kolaborasi, proyek open source, dan peluang karier
+
+<br clear="right"/>
 
 ---
 
-# 💻 Tech Stack:
+## 🛠️ Tech Stack
+
+<div align="center">
 
 ### 🚀 Backend
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) 
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) 
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) 
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=Prisma&logoColor=white) 
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/mongodb-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-
----
+<img src="https://skillicons.dev/icons?i=go,nodejs,express,nestjs,prisma,postgres,mysql,mongodb,redis,firebase&perline=10" alt="backend"/>
 
 ### 🎨 Frontend
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Next JS](https://img.shields.io/badge/next-black?style=for-the-badge&logo=next.js&logoColor=white) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) 
-
----
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,js,ts,html,css&perline=8" alt="frontend"/>
 
 ### ☁️ Cloud & DevOps
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-
----
+<img src="https://skillicons.dev/icons?i=azure,docker,nginx,githubactions,linux&perline=5" alt="devops"/>
 
 ### ⚙️ Tools
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) 
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma&perline=5" alt="tools"/>
+
+</div>
 
 ---
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=renarmndo&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=renarmndo&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=renarmndo&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=renarmndo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117" alt="stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=renarmndo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117" alt="top langs"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=renarmndo&theme=tokyonight&hide_border=true&background=0D1117&date_format=j%20M%5B%20Y%5D" alt="streak"/>
+
+</div>
 
 ---
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=renarmndo&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## 🏆 Trofi GitHub
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=renarmndo&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies"/>
+</div>
 
 ---
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 📈 Grafik Aktivitas
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=renarmndo&theme=tokyo-night&hide_border=true&area=true&custom_title=Grafik%20Kontribusi%20Saya" alt="activity graph" width="95%"/>
+</div>
 
 ---
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=renarmndo&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## 🐍 Snake Kontribusi
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/renarmndo/renarmndo/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/renarmndo/renarmndo/output/github-contribution-grid-snake.svg">
+  <img alt="snake animation" src="https://raw.githubusercontent.com/renarmndo/renarmndo/output/github-contribution-grid-snake-dark.svg">
+</picture>
+</div>
+
+> ℹ️ Animasi ular butuh GitHub Action `snake.yml` (lihat file terpisah) dan nama repo harus sama dengan username: `renarmndo/renarmndo`.
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=renarmndo&icon=0&color=0)](https://visitcount.itsvg.in)
+## 💬 Kutipan Developer
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote"/>
+</div>
+
+---
+
+## 🌐 Hubungi Saya
+
+<div align="center">
+
+<a href="https://linkedin.com/in/rendanihutagaol"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://instagram.com/_renarmando"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://facebook.com/Rendani%20Hutagaol"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="https://tiktok.com/@renarmndo"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/></a>
+
+<br/><br/>
+
+⭐ *Kalau kamu suka profil ini, jangan lupa kasih bintang di repo-repo saya!* ⭐
+
+</div>
+
+<!-- FOOTER ANIMASI -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=140&section=footer&animation=fadeIn" width="100%" alt="footer"/>
