@@ -133,9 +133,9 @@ flowchart LR
 
 | Proyek | Deskripsi | Tech |
 |:--|:--|:--|
-| [**nama-proyek-1**](https://github.com/renarmndo/nama-proyek-1) | Tulis deskripsi singkat proyek kamu di sini | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) |
-| [**nama-proyek-2**](https://github.com/renarmndo/nama-proyek-2) | Tulis deskripsi singkat proyek kamu di sini | ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
-| [**nama-proyek-3**](https://github.com/renarmndo/nama-proyek-3) | Tulis deskripsi singkat proyek kamu di sini | ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Tailwind](https://img.shields.io/badge/-Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
+| [**Noel Futsal**](https://github.com/renarmndo/Sistem-Booking-LapanganXPaymentGateaway) | Sistem booking lapangan futsal dengan slot real-time, pembayaran Midtrans, kasir, refund, laporan pendapatan, dan utilisasi lapangan. | ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| [**HRIS Sistem V1**](https://github.com/renarmndo/HRIS_SISTEM_V1) | Sistem HRIS modul 1 untuk pengelolaan data karyawan, absensi, dan kebutuhan operasional SDM berbasis web. | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| [**Portofolio Profile**](https://github.com/renarmndo/Portofolio_Profile) | Website portofolio pribadi responsif untuk menampilkan profil, skill, dan proyek dengan styling modern. | ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/-Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 
 </div>
 
@@ -179,4 +179,4 @@ flowchart LR
 </div>
 
 <!-- FOOTER ANIMASI -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=140&section=footer&animation=fadeIn" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=140&section=footer&animation=fadeIn&100%" width="100%" alt="footer"/>
